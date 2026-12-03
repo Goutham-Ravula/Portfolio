@@ -292,7 +292,6 @@
         metric: '1.65× lift', metricLabel: 'strongest pair: specialty chocolate → citrus fruit',
         approach: 'Explored 38,765 item sales across 14,963 shopping trips, then mined product pairs with the Apriori algorithm, filtering by support, confidence and lift.',
         finding: 'Found 28 product pairs bought together more often than chance, led by specialty chocolate with citrus fruit at 1.65×. Confidence stays low (9% on average), so these pairs suit shelf-placement tests better than fixed bundles.',
-        image: 'assets/mbgabg.png', imageAlt: 'Association rules between grocery products',
         repo: 'https://github.com/Goutham-Ravula/market-basket-analysis'
       },
       {
@@ -315,7 +314,6 @@
         metric: '91%', metricLabel: 'accuracy placing customers into 11 segments (held-out test set)',
         approach: 'Engineered basket-level features for about 3,600 customers, chose 11 segments with K-means using silhouette scores and PCA, then compared seven classifiers and combined the best in a voting ensemble.',
         finding: 'Random Forest and the voting ensemble put customers in the right segment 91% of the time. On a later period of transactions accuracy dropped to 76%, a sign that shopping behaviour drifts and the model needs regular retraining.',
-        image: 'assets/PCA.jpg', imageAlt: 'Customer clusters plotted on PCA components',
         repo: 'https://github.com/Goutham-Ravula/customer-segmentation'
       },
       {
@@ -338,7 +336,6 @@
         metric: '99%', metricLabel: 'accuracy across 7 weight classes (8-model voting ensemble)',
         approach: 'Encoded 16 lifestyle and body features from the UCI obesity dataset, tuned eight classifiers with grid search and combined them by majority vote.',
         finding: 'Gradient Boosting and CatBoost each reached 98.4% on their own and the ensemble reached 99%. Logistic Regression trailed at 81%, showing the relationships are strongly non-linear.',
-        image: 'assets/Model Evaluation.jpeg', imageAlt: 'Accuracy of each model compared',
         repo: 'https://github.com/Goutham-Ravula/weight_class_prediction'
       },
       {
@@ -350,7 +347,6 @@
         metric: 'Live app', metricLabel: 'enter any ticker and get trend, volatility and a model',
         approach: 'Built a Streamlit app that pulls three years of prices from Yahoo Finance, plots the 100-day moving average and 10-day volatility, and fits a linear regression reporting MAE, RMSE and R².',
         finding: 'Deployed and publicly usable: a non-technical user can check any listed stock\'s long-term trend, short-term risk and how well a simple model explains its price.',
-        image: 'assets/streamlit_hero.jpg', imageAlt: 'Stock trend prediction app built in Streamlit',
         live: 'https://goutham-ravula-stock-prediction-project.streamlit.app/',
         repo: 'https://github.com/Goutham-Ravula/Stock-Trend-Prediction'
       },
